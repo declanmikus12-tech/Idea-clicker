@@ -1,0 +1,2 @@
+# Idea-clicker
+Clicker game 
